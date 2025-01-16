@@ -28,8 +28,8 @@
    ```
    Link edoras_core to the cFS's edoras_app:
    ```
-   ln -s ../edoras_core/install/lib/libedoras_core.so build/exe/cpu1/cf/libedoras_core.so
-   ln -s ../edoras_core/install/lib/libedoras_core.so build/exe/cpu2/cf/libedoras_core.so
+   ln -sr ../edoras_core/install/lib/libedoras_core.so build/exe/cpu1/cf/libedoras_core.so
+   ln -sr ../edoras_core/install/lib/libedoras_core.so build/exe/cpu2/cf/libedoras_core.so
    cd ..
    ```
 
